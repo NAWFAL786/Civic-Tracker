@@ -1,0 +1,6 @@
+{
+  "name": "Bengaluru Civic Tracker",
+  "description": "Hyperlocal civic and commute issue tracker for Bengaluru residents.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

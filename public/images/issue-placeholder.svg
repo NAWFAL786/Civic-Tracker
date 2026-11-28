@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" fill="none">
+  <rect width="800" height="450" fill="#EFF6FF" />
+  <rect x="24" y="24" width="752" height="402" rx="16" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="2" />
+  <path d="M260 300L355 195L430 275L490 220L560 300H260Z" fill="#DBEAFE" />
+  <circle cx="340" cy="155" r="24" fill="#93C5FD" />
+  <text x="400" y="348" text-anchor="middle" fill="#1E3A8A" font-family="system-ui, sans-serif" font-size="20" font-weight="600">
+    Bengaluru Civic Evidence Photo
+  </text>
+  <text x="400" y="376" text-anchor="middle" fill="#64748B" font-family="system-ui, sans-serif" font-size="14">
+    Sample issue record · Upload real photo when reporting
+  </text>
+</svg>
